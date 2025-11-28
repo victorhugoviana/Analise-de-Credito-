@@ -13,7 +13,7 @@ codigos_sgs = {
     'Selic': 432               # Selic Meta
 }
 
-# CORREÇÃO: Ajustamos a data de início para 2016 para respeitar o limite de 10 anos
+
 # da API para séries diárias (como a Selic).
 data_inicio = '2016-01-01'
 
